@@ -1,10 +1,10 @@
 import 'package:intl/intl.dart';
 
 class Task {
-  int? id; // Long in Java maps to int? in Dart
+  int? id; 
   String title;
   String description;
-  DateTime dueDate; // LocalDate maps to a string which we convert to DateTime
+  DateTime dueDate;
   bool isCompleted;
 
   Task({
@@ -15,7 +15,6 @@ class Task {
     this.isCompleted = false,
   });
 
-  // Factory constructor to convert Spring Boot JSON responses into a Flutter Task object
   factory Task.fromJson(Map<String, dynamic> json) {
     return Task(
       id: json['id'] as int?,
